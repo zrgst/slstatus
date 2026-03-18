@@ -6,6 +6,7 @@ include config.mk
 
 REQ = util
 COM =\
+	components/alsa_master_vol\
 	components/battery\
 	components/cat\
 	components/cpu\
@@ -26,7 +27,6 @@ COM =\
 	components/temperature\
 	components/uptime\
 	components/user\
-	components/volume\
 	components/wifi
 
 all: slstatus
