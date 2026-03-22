@@ -66,10 +66,11 @@ static const char unknown_str[] = "n/a";
  */
 static const struct arg args[] = {
 	/* function format          argument */
-	{ vol_perc,         " 󰓃  %s%% | ",       "default" },
-	{ ipv4,         " 󰩠 %s | ",       "enp6s0" },
-	{ ram_used, "󰍛 %s | " ,           	NULL },
-	{ cpu_perc, "󰻠 %s%% | ", 	     "%F %T" },
-	{ datetime, "󰃭 %s",           "%y-%m-%d %H:%M" },
+	{ run_command,		"󰋄 %s | ",		"mpc current || echo 'Stoppet.'"},
+	{ vol_perc,         	" 󰓃  %s%% | ",       	"default"			},
+/*	{ ipv4,         	" 󰩠 %s | ",       	"enp6s0"			}, */
+/*	{ ram_used, 		"󰍛 %s | " ,           	NULL }, */
+/*	{ cpu_perc, 		"󰻠 %s%% | ", 	     	"%F %T" 			}, */
+	{ datetime, 		" %s",           	"%H:%M" 		},
 };
 
